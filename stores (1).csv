@@ -1,0 +1,26 @@
+store_id,store_name,city,region
+1,Store 01,Pune,West
+2,Store 02,Mumbai,West
+3,Store 03,Nashik,West
+4,Store 04,Nagpur,West
+5,Store 05,Thane,West
+6,Store 06,Kolhapur,West
+7,Store 07,Aurangabad,West
+8,Store 08,Solapur,West
+9,Store 09,Satara,West
+10,Store 10,Sangli,West
+11,Store 11,Delhi,North
+12,Store 12,Jaipur,North
+13,Store 13,Ahmedabad,North
+14,Store 14,Surat,North
+15,Store 15,Bengaluru,South
+16,Store 16,Mysuru,South
+17,Store 17,Hyderabad,South
+18,Store 18,Chennai,South
+19,Store 19,Kochi,South
+20,Store 20,Kozhikode,South
+21,Store 21,Indore,Central
+22,Store 22,Bhopal,Central
+23,Store 23,Lucknow,Central
+24,Store 24,Kanpur,Central
+25,Store 25,Goa,Central
