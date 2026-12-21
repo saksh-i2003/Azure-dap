@@ -1,0 +1,17 @@
+product_id,product_name,category,brand,cost_price
+1,Wireless Mouse,Electronics,Logitech,18.0
+2,USB-C Hub,Electronics,Anker,28.0
+3,Bluetooth Speaker,Electronics,JBL,42.0
+4,Webcam HD,Electronics,Logitech,35.0
+5,Notebook A5,Office,Moleskine,5.0
+6,Pen Set,Office,Pilot,3.5
+7,Desk Lamp,Office,TaoTronics,16.0
+8,Whiteboard,Office,Quartet,25.0
+9,Standing Desk,Furniture,FlexiSpot,180.0
+10,Ergonomic Chair,Furniture,Herman Miller,520.0
+11,Monitor Arm,Furniture,AmazonBasics,55.0
+12,Filing Cabinet,Furniture,HON,90.0
+13,Copy Paper 500pk,Supplies,HP,4.0
+14,Sticky Notes,Supplies,Post-it,2.0
+15,Binder Clips 100pk,Supplies,Officemate,2.5
+16,Tape Dispenser,Supplies,Scotch,5.5
